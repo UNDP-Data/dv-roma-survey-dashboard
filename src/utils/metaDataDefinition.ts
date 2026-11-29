@@ -1,5 +1,5 @@
-const SITE_URL = 'SITE_URL';
-const SITE_NAME = 'Roma Socio-Economic Scoreboard';
+const SITE_URL = 'https://roma-scoreboard.eurasia.undp.org';
+const SITE_NAME = 'Roma Socio-Economic Scoreboard | UNDP';
 const DEFAULT_DESC =
   'The Roma Socio-Economic Scoreboard is a snapshot of key social and economic indicators based on harmonized, comparable data from household surveys across Georgia, Moldova and Ukraine.';
 

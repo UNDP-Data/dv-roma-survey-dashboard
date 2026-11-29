@@ -1,4 +1,12 @@
 import { createLazyRoute } from '@tanstack/react-router';
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from '@undp/design-system-react/Breadcrumb';
 // import { Button } from '@undp/design-system-react/Button';
 // import { Grid, GridItem } from '@undp/design-system-react/Grid';
 import { PageSection } from '@undp/design-system-react/PageSection';
@@ -45,7 +53,19 @@ export function Resource() {
   ];
   */
   return (
-    <PageSection>
+    <PageSection className='py-20'>
+      <Breadcrumb variant='default'>
+        <BreadcrumbList>
+          <BreadcrumbItem>
+            <BreadcrumbLink href='/'>Home</BreadcrumbLink>
+          </BreadcrumbItem>
+          <BreadcrumbSeparator />
+          <BreadcrumbItem>
+            <BreadcrumbPage>Resources</BreadcrumbPage>
+          </BreadcrumbItem>
+        </BreadcrumbList>
+      </Breadcrumb>
+      <Spacer size='4xl' />
       <H1 size='sm'>Resources</H1>
       <Spacer size='2xl' />
       <P>Coming soon</P>

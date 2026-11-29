@@ -1,11 +1,31 @@
 import { createLazyRoute } from '@tanstack/react-router';
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from '@undp/design-system-react/Breadcrumb';
 import { PageSection } from '@undp/design-system-react/PageSection';
 import { Spacer } from '@undp/design-system-react/Spacer';
 import { H1, H4, P } from '@undp/design-system-react/Typography';
 
 export function About() {
   return (
-    <PageSection className='max-w-5xl'>
+    <PageSection className='max-w-5xl py-20'>
+      <Breadcrumb variant='default'>
+        <BreadcrumbList>
+          <BreadcrumbItem>
+            <BreadcrumbLink href='/'>Home</BreadcrumbLink>
+          </BreadcrumbItem>
+          <BreadcrumbSeparator />
+          <BreadcrumbItem>
+            <BreadcrumbPage>About</BreadcrumbPage>
+          </BreadcrumbItem>
+        </BreadcrumbList>
+      </Breadcrumb>
+      <Spacer size='4xl' />
       <H1 size='sm'>About the Roma Socio-economic Scoreboard</H1>
       <Spacer size='2xl' />
       <P>

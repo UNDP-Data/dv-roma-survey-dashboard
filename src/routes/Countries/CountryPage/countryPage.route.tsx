@@ -10,7 +10,7 @@ export default function createCountryPageRoute(parentRoute: AnyRootRoute) {
       const countryName = COUNTRIES.find((d) => d.isoCode === params.countryId)?.name;
       return metaDataDefinition({
         path: `/countries/${params.countryId}`,
-        title: `Roma Socio-Economic Scoreboard | ${countryName}`,
+        title: `Roma Socio-Economic Scoreboard | ${countryName} | UNDP`,
         description: `The Roma Socio-Economic Scoreboard is a snapshot of key social and economic indicators based on harmonized, comparable data from household surveys across ${countryName}`,
       });
     },
