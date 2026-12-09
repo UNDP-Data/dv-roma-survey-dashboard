@@ -68,7 +68,12 @@ export function Resource() {
       <Spacer size='4xl' />
       <H1 size='sm'>Resources</H1>
       <Spacer size='2xl' />
-      <P>Coming soon</P>
+      <P>
+        The Resources page brings together UNDP's latest research and integrated analysis on the
+        multidimensional vulnerabilities of Roma across EU enlargement partners: country reports and
+        supporting materials on the 2025 Multi-country Survey on Socio-economic Vulnerabilities of
+        Roma. <span className='italic'>Resources will be added soon.</span>
+      </P>
       {/*
         
       <Grid noOfCol={{ base: 1, sm: 2, md: 4 }} gap='32px'>
