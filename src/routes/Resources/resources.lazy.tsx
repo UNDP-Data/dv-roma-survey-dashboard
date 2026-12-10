@@ -72,7 +72,11 @@ export function Resource() {
         The Resources page brings together UNDP's latest research and integrated analysis on the
         multidimensional vulnerabilities of Roma across EU enlargement partners: country reports and
         supporting materials on the 2025 Multi-country Survey on Socio-economic Vulnerabilities of
-        Roma. <span className='italic'>Resources will be added soon.</span>
+        Roma. <br />
+        <br />
+        <span className='italic'>
+          Country Reports for Georgia, Moldova and Ukraine will be published on this page soon.
+        </span>
       </P>
       {/*
         
