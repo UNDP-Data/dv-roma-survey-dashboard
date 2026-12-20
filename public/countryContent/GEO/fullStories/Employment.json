@@ -54,7 +54,11 @@
       "content": [
         {
           "type": "text",
-          "content": "Young Roma women are much less likely than their non-Roma peers to be studying, and more than half are neither in employment, education or training. Accounts of care responsibilities for children and younger siblings help explain why a course or job can be difficult to take up."
+          "content": "Young Roma women are much less likely than their non-Roma peers to be studying, and more than half are neither in employment, education or training. Most of them are not looking for work either: they are outside the labor market rather than unemployed, and beyond the reach of services built around job seekers."
+        },
+        {
+          "type": "text",
+          "content": "Accounts of care responsibilities for children and younger siblings help explain why a course or job can be difficult to take up. But the costs of missed opportunities in early adulthood and early career carry into later working life, when the work that remains within reach is mostly informal and unprotected."
         },
         {
           "type": "graph",
@@ -87,6 +91,7 @@
           "settings": {
             "height": 300,
             "leftMargin": 150,
+            "colorDomain": ["Roma women", "Non-Roma women"],
             "footNote": "Note: NEET follows the FRA definition and covers young people aged 16 to 24 who are not in employment, education or training. The Employed and In Education (not working) indicators are for the ages 15 to 24."
           }
         },
@@ -116,6 +121,14 @@
         {
           "type": "text",
           "content": "Among adults aged 25 to 64, Roma women are more likely to work than non-Roma women. Yet the near-universal informality of women’s employment makes clear how little a job alone says about their economic independence. For working conditions, street vending or trading in local markets offer flexibility to fit income-generating activities around care responsibilities, but they have little protection when adversities interrupt their income."
+        },
+        {
+          "type": "text",
+          "content": "Employment statistics alone therefore give an incomplete picture of Roma women’s economic opportunities and their experience in the labor market: the pressures of family and care responsibilities limit their educational and skills attainment in childhood and early adulthood, which further influences their labor market participation and the type of work they can take up. And even when they strive to find a job, they report more frequently experiences of discrimination in their job search experience."
+        },
+        {
+          "type": "text",
+          "content": "Informal employment can bring the earnings to sustain a household, but it does not translate into economic independence: fewer Roma women than non-Roma women have money of their own, and fewer than half decide mostly on their own how to spend it."
         },
         {
           "type": "multiGraph",

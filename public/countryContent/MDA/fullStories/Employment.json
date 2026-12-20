@@ -7,13 +7,17 @@
       "content": [
         {
           "type": "text",
-          "content": "Half of Roma aged 16 to 24 are outside employment, education and training, compared with around one in six nearby non-Roma. The gap is particularly wide for young women. These figures cover people with different circumstances, including responsibilities at home and efforts to find a course or a job."
+          "content": "Half of Roma aged 16 to 24 are outside employment, education and training, compared with around one in six nearby non-Roma. The gap is particularly wide for young women. Most of these young women are not looking for work either: they are outside the labour market rather than unemployed, and beyond the reach of services built around job seekers. These figures cover people with different circumstances, including responsibilities at home and efforts to find a course or a job."
+        },
+        {
+          "type": "text",
+          "content": "For young Roma women, unpaid care and household responsibilities can create additional barriers to returning to education or finding paid work. The years spent outside both narrow the qualifications and work experience they carry into adulthood, with lasting consequences for their labour market participation and economic independence."
         },
         {
           "type": "graph",
           "graphType": "groupedBarChart",
-          "title": "Young people not in employment, education or training (NEET)",
-          "subTitle": "Share of all people aged 16 to 24 who are neither employed nor in education or training, shown for Roma and nearby non-Roma, overall and by sex",
+          "title": "Young people not in employment, education or training (NEET), ages 16–24",
+          "subTitle": "Share of all people aged 16–24 who are neither employed nor in education or training, shown for Roma and nearby non-Roma, overall and by sex.",
           "data": [
             {
               "label": "Overall",
@@ -112,7 +116,7 @@
           ],
           "subTitle": [
             "Only those employed, aged 15 to 64",
-            "Only those employed, aged 15 to 64"
+            "Only those employed"
           ],
           "data": [
             [
@@ -170,7 +174,7 @@
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "Economically inactive",
-          "subTitle": "Everyone aged 15 to 64, %",
+          "subTitle": "Everyone aged 15 to 64",
           "data": [
             {
               "label": "Overall",
@@ -201,6 +205,10 @@
         {
           "type": "text",
           "content": "Families piece together a living through seasonal labour, trading and occasional jobs. People combine activities and arrange working hours around family responsibilities. But earnings can stop while rent, food and utility expenses continue."
+        },
+        {
+          "type": "text",
+          "content": "For Roma women, limited childcare and inflexible work or training schedules shape both whether they work and the type of work they can accept. Informal or seasonal jobs can be fitted around care, but they bring less predictable earnings and protection, and they do not necessarily translate into economic independence: fewer Roma women than non-Roma women have money of their own. Those who do mostly decide themselves how to spend it, so the gap lies in access to income rather than control over it."
         },
         {
           "type": "quote",

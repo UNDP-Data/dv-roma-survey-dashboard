@@ -10,6 +10,14 @@
           "content": "Many young Roma leave school without a qualification and find neither a course nor a job to move into. Young Roma women are particularly likely to miss these opportunities. Household duties often begin in childhood, leaving less time for learning, while early marriage can further narrow their options. As their peers enter training or gain work experience, many have few opportunities to do the same. This makes an independent income harder to establish and can leave them reliant on occasional, unprotected work."
         },
         {
+          "type": "text",
+          "content": "The forms of economic insecurity, however, are also gendered and frequently differ for Roma women and men. Roma men are employed more often than Roma women, yet, but nearly nine in ten do so informally. Further, wartime restrictions on movement make some men wary of traveling for jobs or directly restrict mobility."
+        },
+        {
+          "type": "text",
+          "content": "Conversely, for Roma women, insecurity begins with access to work itself. Fewer than one in six are employed, and three in four are outside the labor market altogether. The gap with Roma men is more than twice that between non-Roma women and men. Where they earn, the accounts point to occasional selling or cleaning arranged around childcare, which offers flexibility but rarely continuity. Fewer can fall back on savings of their own, and most rely on income earned by others in the household."
+        },
+        {
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "Young people not in employment, education or training (NEET), ages 16 to 24",
@@ -43,7 +51,7 @@
         },
         {
           "type": "text",
-          "content": "More Roma young women are NEETs, and overall, Roma women are pronouncedly left out of the labor force. The rate is 29 percentage points higher than non-Roma women, and 24 percentage points higher than Roma men."
+          "content": "More Roma young women are NEETs, and overall, Roma women are pronouncedly left out of the labor force. The rate is 29 percentage points higher than non-Roma women, and 24 percentage points higher than Roma men. The gender disparity is unique to Roma: surveyed young non-Roma women and men are employed at similar rates, while young Roma women are less than a third as likely to work as young Roma men."
         },
         {
           "type": "text",
@@ -240,6 +248,10 @@
         {
           "type": "text",
           "content": "Even households with a working head can struggle to afford food, bills and unexpected expenses. Limited savings leave little protection against unplanned, sudden household expenses. Social assistance helps some households through, but they soften the shortfall without closing it."
+        },
+        {
+          "type": "text",
+          "content": "Women’s own resources are thinner still. Four in ten Roma women have money of their own, against eight in ten non-Roma women, and Roma women are more often than Roma men left with no one to turn to for money in an emergency. Among non-Roma, it is men who are more often in that position."
         },
         {
           "type": "graph",

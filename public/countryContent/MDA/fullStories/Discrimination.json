@@ -10,6 +10,10 @@
           "content": "Around 34 percent of Roma respondents experienced discrimination because of ethnicity, skin colour or language in the previous year, compared with 5 percent of nearby non-Roma respondents."
         },
         {
+          "type": "text",
+          "content": "Roma women and men report ethnic discrimination at the same rate, but its practical costs and implications can differ. Cumbersome administrative tasks, repetitive visits, and commute bloat the time dedicated for receiving services, crowding out their time together with unpaid care duties, which they could dedicate to employment, training or social well-being."
+        },
+        {
           "type": "graph",
           "graphType": "unitChart",
           "value": 34,
@@ -30,7 +34,7 @@
       "content": [
         {
           "type": "text",
-          "content": "Almost half of Roma respondents who sought work in the previous five years reported discrimination while doing so: 47 percent, compared with 10 percent of nearby non-Roma jobseekers."
+          "content": "Almost half of Roma respondents who sought work in the previous five years reported discrimination while doing so: 47 percent, compared with 10 percent of nearby non-Roma jobseekers. At their workplace experience, Roma women report discrimination slightly more often than Roma men."
         },
         {
           "type": "graph",
@@ -62,7 +66,7 @@
         },
         {
           "type": "text",
-          "content": "The internet gap at home matters here too. Online information and applications are harder to use without a connection or practical help. In-person services remain essential for people who cannot complete these steps online."
+          "content": "The connectivity gap at home matters here too. It is widest for Roma women, who are less connected than both Roma men and non-Roma women, which can make it harder to obtain information or complete procedures without assistance or travel. Online information and applications are harder to use without a connection or practical help. In-person services remain essential for people who cannot complete these steps online."
         },
         {
           "type": "graph",

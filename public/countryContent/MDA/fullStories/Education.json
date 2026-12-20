@@ -10,10 +10,14 @@
           "content": "Participation is lower at every stage of education. Roma children and young people are less likely than their non-Roma neighbours to be enrolled at every stage, from preschool to university. The largest gaps come before primary school and at upper secondary level, when continued study can open the way to further qualifications and work."
         },
         {
+          "type": "text",
+          "content": "The disadvantage affects girls and boys alike through primary and secondary school. For Roma girls, however, the disparity is more pronounced at both ends of the education pathway: they are less likely than boys to attend preschool and to reach tertiary education."
+        },
+        {
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "Net enrolment by education stage",
-          "subTitle": "Roma and non-Roma, %",
+          "subTitle": "Roma and non-Roma, all five stages on one scale",
           "data": [
             {
               "label": "Pre-primary",
@@ -66,13 +70,13 @@
       "content": [
         {
           "type": "text",
-          "content": "The gap also extends across adult life. Only about one in ten Roma aged 18 to 65 have at least an upper secondary qualification, compared with six in ten nearby non-Roma. Roma women are less likely to hold one than Roma men. Returning to learning means finding time alongside earning a living and supporting a family."
+          "content": "The gap also extends across adult life. Only about one in ten Roma aged 18 to 65 have at least an upper secondary qualification, compared with six in ten nearby non-Roma. Roma women are less likely to hold one than Roma men. With a wide gap in formal educational attainment, the gap carries into adulthood and narrows their access to paid work, training and services. Returning to learning means finding time alongside earning a living and supporting a family."
         },
         {
           "type": "graph",
           "graphType": "groupedBarChart",
-          "title": "Completed secondary education",
-          "subTitle": "Ages 18 to 65, %",
+          "title": "Completed secondary education, ages 18 to 65",
+          "subTitle": "Share of people aged 18 to 65 who have completed secondary education",
           "data": [
             {
               "label": "Overall",
@@ -152,7 +156,7 @@
         },
         {
           "type": "text",
-          "content": "Interrupted schooling does not mean there is no drive to learn. Some respondents describe returning to courses, only to find that the documents or qualifications they bring are not accepted. Time and money spent on training can then fail to lead to the work they hoped for. Recognition of qualifications or lack of documentation become a barrier on Roma individuals’ education journeys. And the options for adult education is an option can be narrowed by competing work and family priorities."
+          "content": "Interrupted schooling does not mean there is no drive to learn. For girls in particular, it is often less ambition than circumstances, including marriage and responsibilities at home, that cut education short. Some respondents describe returning to courses, only to find that the documents or qualifications they bring are not accepted. Time and money spent on training can then fail to lead to the work they hoped for. Recognition of qualifications or lack of documentation become a barrier on Roma individuals’ education journeys. And the options for adult education is an option can be narrowed by competing work and family priorities."
         },
         {
           "type": "quote",

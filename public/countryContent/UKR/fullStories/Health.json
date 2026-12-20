@@ -10,6 +10,14 @@
           "content": "Poor health is more common among working-age Roma than among their non-Roma neighbors. For people relying on physically demanding or irregular work, this can affect both their ability to earn and the household’s resources for care."
         },
         {
+          "type": "text",
+          "content": "The burden of healthcare access and limited resources is more pronounced for Roma women. They report poor health more often than Roma men, and their gap with non-Roma women is several times the gap among men. Such difference, in contrast, is barely observable among their non-Roma neighbors."
+        },
+        {
+          "type": "text",
+          "content": "Concurrently, Roma women’s unpaid care duties for children or other family members can compete with their own needs, compounded by tight household budgets."
+        },
+        {
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "Bad or very bad self-rated health",

@@ -10,6 +10,10 @@
           "content": "A steadier job could make rent more manageable and leave money for treatment. Continuing education could widen the choice of work. But pursuing these possibilities also means being accepted by people who have the power to grant or deny them opportunities. Roma individuals report ethnic discrimination far more often than their neighbors, with the highest share among young people. At a formative stage of life when they are seeking to establish independence, prejudice can narrow the choices they are trying to expand."
         },
         {
+          "type": "text",
+          "content": "Discrimination is also experienced differently by Roma women and men: men more often report unequal treatment in everyday life, while Roma women who look for work report discrimination particularly often, casting an additional barrier on their way into formal and decent employment."
+        },
+        {
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "Discrimination on grounds of ethnicity or skin color",
@@ -89,7 +93,7 @@
         },
         {
           "type": "text",
-          "content": "The gaps in financial and digital access are most pronounced for Roma women. When viewed together with access rates for non-Roma women, fewer Roma have internet at home for their own use and more live in a household without any bank account. When wages and benefits arrive through someone else’s account or phone, women can have less say over the money that comes into the household."
+          "content": "The gaps in financial and digital access are most pronounced for Roma women. When viewed together with access rates for non-Roma women, fewer Roma have internet at home for their own use and more live in a household without any bank account. In their accounts, the economic costs are often reported as the main barrier: Roma women are far more likely than Roma men or non-Roma women to say they cannot afford internet at home. When wages and benefits arrive through someone else’s account or phone, women can have less say over the money that comes into the household."
         },
         {
           "type": "graph",

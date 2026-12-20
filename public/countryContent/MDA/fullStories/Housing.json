@@ -49,6 +49,10 @@
           "content": "Many Roma homes lack indoor sanitation or need repairs to roofs, walls and floors. Sewerage connections and internet access are also less common than among nearby non-Roma. These gaps affect the home’s everyday use, from washing and keeping rooms dry to studying or looking for work online."
         },
         {
+          "type": "text",
+          "content": "The burden of these absences is experienced in different and uneven ways among household members. Women’s accounts, however, describe combining care for children and relatives with efforts to earn, and a home without indoor sanitation or with damp rooms makes that care more time-consuming, leaving less of the day for paid work or for finding a job or course."
+        },
+        {
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "Facilities in the dwelling",

@@ -147,6 +147,10 @@
           "content": "Inadequate facilities also make care and household tasks more demanding, adding to pressures on those who combine them with paid work. Limited transport connections can make reaching jobs and services harder still."
         },
         {
+          "type": "text",
+          "content": "The survey does not show how these tasks are divided within the household. But where women already carry a larger share of care, gaps in facilities lengthen the hours it takes and reduce the time left for earning or for looking for something better."
+        },
+        {
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "Household economic security",

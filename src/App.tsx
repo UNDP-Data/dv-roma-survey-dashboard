@@ -60,7 +60,7 @@ const whatTheScoreboardOffersCards = [
   {
     title: 'Resources',
     description:
-      'Country reports with integrated and policy-relevant analysis of Roma vulnerabilities.',
+      'Country reports with integrated and policy-relevant analysis of Roma households’ vulnerabilities.',
     route: '/resources',
     icon: '/imgs/03-resources.svg',
   },
@@ -73,14 +73,13 @@ const whatYouCanDoCards = [
       'Use the indicators to track progress for EU reporting, national strategies and commitments, and policy evaluation.',
   },
   {
-    title: 'Design evidence-driven policy and programme cycles',
+    title: 'Design evidence-driven policies and programmes',
     description:
       'Identify priority areas for underserved households and how needs differ based on sex, age, settlement type and household circumstances.',
   },
   {
     title: 'Strengthen advocacy and policy dialogue',
-    description:
-      'Bring partners together to amplify the inclusion of Roma and the disadvantages they face as priority in policy debates.',
+    description: 'Bring partners together to prioritize Roma and the disadvantages they face.',
   },
 ];
 
@@ -116,8 +115,8 @@ function App() {
           </H3>
           <Spacer size='2xl' />
           <P>
-            For the Roma communities scattered across Europe and its neighbours, precarious
-            livelihoods and discrimination are everyday realities. Roma are resilient, but they
+            For Roma communities scattered across Europe and its neighbours, precarious livelihoods
+            and discrimination are everyday realities. Roma households are resilient, but they
             struggle with barriers of poverty and exclusion, and often invisibility.
           </P>
           <P>
@@ -127,8 +126,8 @@ function App() {
           </P>
           <P>
             The Scoreboard is a resource for policymakers, researchers, civil society organizations,
-            and advocates working to advance well-being of Roma communities. By making evidence more
-            visible and accessible, it brings the challenges Roma face into sharper focus and
+            and advocates working to advance the well-being of Roma communities. By making evidence
+            more visible and accessible, it brings the challenges Roma face into sharper focus and
             supports policy and programme design, policy monitoring and data-driven decision-making.
           </P>
         </div>
@@ -213,11 +212,12 @@ function App() {
             <P>
               The indicators derived from the 2025 Multi-country Survey on Socio-economic
               Vulnerabilities of Roma measure disparities between Roma and neighboring non-Roma
-              households across five key socio-economic dimensions, complemented by personal stories
-              collected from 1,369 individuals across Georgia, Moldova and Ukraine, and geospatial
-              findings. The dimensions shed light on the distinct barriers Roma face in accessing
-              education and vocational training, economic security, safe and adequate housing, or
-              health care, each compounding one another to shape pathways of vulnerability.
+              households across five key socio-economic dimensions. Personal stories collected from
+              1,369 individuals across Georgia, Moldova and Ukraine provide a complement to these
+              indicators, as do the findings of a geospatial analysis. Together, these approaches
+              shed light on the distinct barriers Roma face in accessing education and vocational
+              training, economic security, safe and adequate housing, and health care, as well as
+              how the barriers compound one another to shape pathways of vulnerability.
             </P>
           </div>
           <Spacer size='2xl' />
@@ -280,8 +280,8 @@ function App() {
         <div className='max-w-5xl'>
           <H2>What you can do</H2>
           <P>
-            The Scoreboard provides efforts for Roma-inclusive societies with a shared, public
-            evidence base.
+            The Scoreboard provides a shared, public evidence base to support efforts for Roma
+            inclusion.
           </P>
         </div>
         <Spacer size='2xl' />
