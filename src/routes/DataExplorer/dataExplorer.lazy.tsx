@@ -71,12 +71,14 @@ export const dataExplorer = () => {
       <div className='flex w-full flex-col bg-surface p-6 md:p-10'>
         <H4 weight='bold'>Download Data</H4>
         <P size='lg' marginBottom='none'>
-          Lorem ipsum dolor sit amet consectetur. Consequat tempus.
+          Survey datasets and questionnaires will be available soon
         </P>
+        {/*
         <Spacer size='2xl' />
         <Button variant='link' endIcon='download' padding='none' className='w-fit'>
           Download
         </Button>
+          */}
       </div>
     </PageSection>
   );
