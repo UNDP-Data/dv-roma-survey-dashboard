@@ -13,7 +13,7 @@
           "type": "graph",
           "graphType": "groupedBarChart",
           "title": "People living in overcrowded homes",
-          "subTitle": "Share of all people aged 16 to 24 who are neither employed nor in education or training, shown for Roma and nearby non-Roma, overall and by sex",
+          "subTitle": "Share of people living in homes with too few rooms for the household's size and composition",
           "data": [
             {
               "label": "All ages",
