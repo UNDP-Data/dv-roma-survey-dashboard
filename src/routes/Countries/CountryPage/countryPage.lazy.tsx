@@ -231,7 +231,7 @@ export function CountryPage() {
                   </div>
                 </GridItem>
                 <GridItem className='group cursor-pointer bg-background text-content-primary'>
-                  <Link to='/data-explorer'>
+                  <Link to='/data-explorer' search={{ country: countryCode }}>
                     <div className='flex h-full w-full flex-col p-8'>
                       <H5>Explore the data</H5>
                       <P size='base' className='grow' marginBottom='none'>

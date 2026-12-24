@@ -19,7 +19,8 @@ import {
   StatCardTitle,
   StatCardValue,
 } from '@undp/design-system-react/StatCard';
-import { H1, H2, H3, H4, H5, P } from '@undp/design-system-react/Typography';
+import { H1, H2, H4, H5, P } from '@undp/design-system-react/Typography';
+import { ChevronDown } from 'lucide-react';
 import { THEME_LABELS } from './Constants';
 import { CardEl } from './components/CardEl';
 import { QuoteBlock } from './components/QuoteBlock';
@@ -89,30 +90,48 @@ function App() {
     <div className='flex flex-col antialiased'>
       <section
         id='header'
-        className='mx-auto flex min-h-auto w-full flex-col items-center justify-between gap-0 bg-linear-to-b from-[#9ACFF0] via-[#CFE6F4] to-[#F6F0E6] pt-20 pl-4 text-content-reverse md:flex-row md:gap-10 2xl:min-h-160.5 2xl:pl-[8.3333%]'
+        className='mx-auto flex max-h-199.75 min-h-auto w-full flex-col items-center justify-between gap-0 bg-linear-to-b from-[#9ACFF0] via-[#CFE6F4] to-[#F6F0E6] pt-20 pl-4 text-content-reverse md:flex-row md:gap-10 2xl:min-h-160.5 2xl:pl-[8.3333%]'
       >
         <div className='flex w-full flex-col gap-4 pr-0 md:w-1/2 md:pr-10'>
           <PageHeaderContent>
-            <H1 size='sm' className='text-content-primary'>
-              Roma Socio-economic Scoreboard
+            <H1 size='sm' className='wrap-break-word hyphens-manual text-content-primary'>
+              Roma Socio-eco&shy;nomic Score&shy;board
             </H1>
+            <button
+              type='button'
+              className='w-fit rounded-full bg-foreground p-2'
+              onClick={() =>
+                document
+                  .getElementById('intro-text')
+                  ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+              }
+            >
+              <ChevronDown className='text-content-reverse' />
+            </button>
           </PageHeaderContent>
         </div>
         <div className='w-full pl-4 md:w-1/2 md:px-0'>
-          <img src={`/imgs/homepage-hero.svg`} className='h-auto w-full' alt='hero' />
+          <img
+            src={`/imgs/homepage-hero.svg`}
+            className='block h-auto max-h-120 w-full object-contain object-right md:max-h-179.75'
+            alt='hero'
+          />
         </div>
       </section>
-      <section id='intro-text' className='relative mx-auto w-full px-4 pt-36 pb-16 xl:pb-36'>
+      <section
+        id='intro-text'
+        className='relative mx-auto w-full px-4 pt-12 pb-12 md:pt-24 md:pb-24 xl:pb-36'
+      >
         <img
           src='/imgs/patterns/p02.svg'
           alt=''
           className='absolute right-0 bottom-0 max-xl:hidden'
         />
         <div className='mx-auto max-w-190'>
-          <H3 marginBottom='none'>
+          <H4 marginBottom='none'>
             Despite decades of progress, social and economic exclusion continues to affect Roma
             communities, with disadvantages often passed from one generation to the next.
-          </H3>
+          </H4>
           <Spacer size='2xl' />
           <P>
             For Roma communities scattered across Europe and its neighbours, precarious livelihoods
@@ -132,7 +151,7 @@ function App() {
           </P>
         </div>
       </section>
-      <PageSection backgroundColor='surface'>
+      <PageSection className='py-12 md:py-24' backgroundColor='surface'>
         <H2>Key numbers</H2>
         <Spacer size='2xl' />
         <Grid gap='24px' noOfCol={{ base: 1, md: 3, lg: 4 }}>
@@ -206,7 +225,7 @@ function App() {
           alt=''
           className='absolute right-0 bottom-0 max-xl:hidden'
         />
-        <PageSection>
+        <PageSection className='py-12 md:py-24'>
           <div className='max-w-5xl'>
             <H2>Key socio-economic dimensions</H2>
             <P>
@@ -251,7 +270,7 @@ function App() {
         </PageSection>
         <Spacer size='8xl' />
       </div>
-      <PageSection backgroundColor='surface'>
+      <PageSection className='py-12 md:py-24' backgroundColor='surface'>
         <Grid noOfCol={{ base: 1, md: 2, lg: 4 }} gap='24px'>
           <GridItem noOfColSpan={1}>
             <H2>What the scoreboard offers</H2>
@@ -276,7 +295,7 @@ function App() {
           ))}
         </Grid>
       </PageSection>
-      <PageSection>
+      <PageSection className='py-12 md:py-24'>
         <div className='max-w-5xl'>
           <H2>What you can do</H2>
           <P>
@@ -302,7 +321,7 @@ function App() {
           ))}
         </Grid>
       </PageSection>
-      <PageSection backgroundColor='surface'>
+      <PageSection className='py-12 md:py-24' backgroundColor='surface'>
         <img src='/imgs/logos/logo-eu-en.png' alt='European Union' className='mx-auto h-40' />
       </PageSection>
     </div>

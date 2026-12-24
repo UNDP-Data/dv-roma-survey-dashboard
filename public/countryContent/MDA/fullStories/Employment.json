@@ -153,15 +153,15 @@
               {
                 "label": "Women",
                 "size": [
-                  0,
-                  0
+                  null,
+                  null
                 ]
               },
               {
                 "label": "Men",
                 "size": [
-                  0,
-                  0
+                  null,
+                  null
                 ]
               }
             ]

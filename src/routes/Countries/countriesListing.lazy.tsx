@@ -11,7 +11,7 @@ import { Button } from '@undp/design-system-react/Button';
 import { Grid, GridItem } from '@undp/design-system-react/Grid';
 import { PageSection } from '@undp/design-system-react/PageSection';
 import { Spacer } from '@undp/design-system-react/Spacer';
-import { H2, H5, P } from '@undp/design-system-react/Typography';
+import { H1, H5, P } from '@undp/design-system-react/Typography';
 import { COUNTRIES } from '@/Constants';
 import { CardEl } from '@/components/CardEl';
 
@@ -30,7 +30,7 @@ export function CountriesListing() {
         </BreadcrumbList>
       </Breadcrumb>
       <Spacer size='4xl' />
-      <H2>Explore countries</H2>
+      <H1 size='sm'>Explore countries</H1>
       <Spacer size='2xl' />
       <Grid noOfCol={{ base: 1, sm: 2, md: 4 }} gap='16px'>
         {COUNTRIES.map((country) => (

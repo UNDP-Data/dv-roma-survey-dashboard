@@ -12,14 +12,17 @@ import { DropdownSelect } from '@undp/design-system-react/DropdownSelect';
 import { PageSection } from '@undp/design-system-react/PageSection';
 import { Spacer } from '@undp/design-system-react/Spacer';
 import { H3, H4, P } from '@undp/design-system-react/Typography';
-import { useState } from 'react';
+import { COUNTRIES } from '@/Constants';
 import { DataExplorerEl } from './dataExplorerEl';
 
 export const dataExplorer = () => {
-  const [selectedCountry, setSelectedCountry] = useState({
-    label: 'Moldova',
-    value: 'moldova',
-  });
+  const { country } = Route.useSearch();
+  const navigate = Route.useNavigate();
+  const setCountry = (next?: string) =>
+    navigate({
+      to: '.',
+      search: (prev: { country?: string }) => ({ ...prev, country: next }),
+    });
   return (
     <PageSection className='py-20'>
       <Breadcrumb variant='default'>
@@ -40,23 +43,13 @@ export const dataExplorer = () => {
       <div className='max-w-75 md:max-w-100'>
         <DropdownSelect
           color='blue'
-          value={selectedCountry}
+          value={{
+            value: COUNTRIES.find((d) => d.isoCode === country)?.isoCode || 'MDA',
+            label: COUNTRIES.find((d) => d.isoCode === country)?.name || 'Moldova',
+          }}
           // biome-ignore lint/suspicious/noExplicitAny: Need to fix in the DS
-          onChange={(d: any) => setSelectedCountry(d)}
-          options={[
-            {
-              label: 'Moldova',
-              value: 'moldova',
-            },
-            {
-              label: 'Georgia',
-              value: 'georgia',
-            },
-            {
-              label: 'Ukraine',
-              value: 'ukraine',
-            },
-          ]}
+          onChange={(d: any) => setCountry(d.value)}
+          options={COUNTRIES.map((d) => ({ label: d.name, value: d.isoCode }))}
           showCheck
           size='base'
           variant='light'
@@ -64,9 +57,11 @@ export const dataExplorer = () => {
         />
       </div>
       <Spacer size='4xl' />
-      <H3 className='font-heading uppercase'>Data Explorer for {selectedCountry.label}</H3>
+      <H3 className='font-heading uppercase'>
+        Data Explorer for {COUNTRIES.find((d) => d.isoCode === country)?.name || 'Moldova'}
+      </H3>
       <Spacer size='2xl' />
-      <DataExplorerEl country={selectedCountry.value} />
+      <DataExplorerEl country={COUNTRIES.find((d) => d.isoCode === country)?.isoCode || 'MDA'} />
       <Spacer size='2xl' />
       <div className='flex w-full flex-col bg-surface p-6 md:p-10'>
         <H4 weight='bold'>Download Data</H4>

@@ -5,6 +5,9 @@ import { metaDataDefinition } from '@/utils/metaDataDefinition';
 export default function createDataExplorerRoute(parentRoute: AnyRootRoute) {
   return createRoute({
     path: '/data-explorer',
+    validateSearch: (search): { country?: string } => ({
+      country: typeof search.country === 'string' ? search.country : undefined,
+    }),
     head: () =>
       metaDataDefinition({
         path: '/data-explorer',
