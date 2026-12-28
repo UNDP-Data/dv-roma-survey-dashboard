@@ -94,7 +94,10 @@ function App() {
       >
         <div className='flex w-full flex-col gap-4 pr-0 md:w-1/2 md:pr-10'>
           <PageHeaderContent>
-            <H1 size='sm' className='wrap-break-word hyphens-manual text-content-primary'>
+            <H1
+              size='sm'
+              className='wrap-break-word md:wrap-normal hyphens-manual text-content-primary md:hyphens-none'
+            >
               Roma Socio-eco&shy;nomic Score&shy;board
             </H1>
             <button
